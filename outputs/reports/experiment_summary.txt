@@ -1,0 +1,58 @@
+Lightweight VLN Navigation Agent - Experiment Summary
+============================================================
+Total cases: 5
+Successful navigation cases: 4
+Expected-result matched cases: 5/5
+Average path length of successful cases: 19.75
+
+Case details:
+------------------------------------------------------------
+Case: single_goal_charging_station
+Instruction: 去充电桩
+Description: Single-goal navigation to a reachable landmark.
+Expected success: True
+Actual success: True
+Steps: 1
+Total path length: 13
+Searched nodes: 19
+Failure reason: success
+
+Case: multi_goal_table_to_door
+Instruction: 先去桌子旁边，再到门口
+Description: Multi-step navigation with a nearby blocking landmark.
+Expected success: True
+Actual success: True
+Steps: 2
+Total path length: 14
+Searched nodes: 16
+Failure reason: success
+
+Case: fuzzy_lab_bench
+Instruction: 从当前位置移动到实验台附近
+Description: Fuzzy nearby expression for a blocking landmark.
+Expected success: True
+Actual success: True
+Steps: 1
+Total path length: 17
+Searched nodes: 23
+Failure reason: success
+
+Case: multi_goal_bookshelf_to_sofa
+Instruction: 先到书架，再去沙发
+Description: Two-stage navigation between blocking landmarks.
+Expected success: True
+Actual success: True
+Steps: 2
+Total path length: 35
+Searched nodes: 37
+Failure reason: success
+
+Case: unknown_target_fridge
+Instruction: 去冰箱
+Description: Failure case for an unknown semantic landmark.
+Expected success: False
+Actual success: False
+Steps: 0
+Total path length: 0
+Searched nodes: 0
+Failure reason: unknown_target
